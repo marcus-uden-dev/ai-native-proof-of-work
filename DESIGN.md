@@ -93,6 +93,10 @@ Use a centered 1120-pixel content column. Use a 12-column grid on wide screens a
 - Header repository link: a quiet, muted-color link in the masthead pointing to the public GitHub repository. It never competes visually with the primary conversion actions and is hidden below 760 pixels.
 - Status labels: compact pills for evidence and product maturity. Known values include "Released — closed beta", "Invite-only", "Lead proof", and "Supporting proof". Historical pages may retain "Work in progress" or "Working title" when they describe an earlier evidence edition.
 
+## Earned Signal — lead proof card identity
+
+Only the Earned Signal project heading in Selected proof uses the approved product lockup (four gold bars, wordmark, descriptor centered under the wordmark alone). Use `site/assets/images/job-agent/earned-signal-logo.svg`, a tightly cropped transparent outlined vector derived from the approved product header. Dark ink and muted descriptor adapt the mark to the existing Paper Trail Evidence surface; the product's dark identity and portfolio palette remain unchanged. No tagline or extra backdrop. Keep a semantic h3 and accessible text heading. Left-align the logo with the description, cap its width at 18.75rem, scale down responsively, and leave 1.5rem below it before the description. Preserve evidence chips, claims, links, other project titles, masthead and portfolio favicon.
+
 ## Print
 
 Use the same semantic document for screen and print. Remove navigation and copy controls in print. Keep evidence, status, source labels, links, and contact details visible. Avoid page breaks inside evidence cards.
