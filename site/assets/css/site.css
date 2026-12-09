@@ -682,6 +682,18 @@ h3 {
   letter-spacing: -0.025em;
 }
 
+/* Product identity inside the lead proof card only. */
+.proof-card h3.proof-card__brand {
+  margin-bottom: 1.5rem;
+}
+
+.proof-card__brand img {
+  display: block;
+  width: min(100%, 18.75rem);
+  height: auto;
+}
+
+
 .pill {
   display: inline-flex;
   min-height: 2.1rem;

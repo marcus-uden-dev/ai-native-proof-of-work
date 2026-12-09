@@ -83,6 +83,7 @@
     "scripts/serve-static.mjs",
     "site/404.html",
     "site/assets/css/site.css",
+    "site/assets/images/job-agent/earned-signal-logo.svg",
     "site/assets/js/access-gate.js",
     "site/assets/js/recruiter-review-config.js",
     "site/assets/js/project-replay.js",
